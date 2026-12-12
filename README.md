@@ -22,7 +22,7 @@ A professional and responsive landing page developed for Prodesk IT's Digital Ma
 [View Live Website](https://prodesk-landing-page-two.vercel.app/)
 
 ## Screenshots
-![Prodesk Homepage](assets/homepage.png)
+![Prodesk Homepage](assets/screenshots/homepage.png)
 
 ![Prodesk About Section](assets/about.png)
 
