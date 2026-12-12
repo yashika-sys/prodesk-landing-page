@@ -30,7 +30,7 @@ A professional and responsive landing page developed for Prodesk IT's Digital Ma
 
 ![Prodesk Contact Section](assets/contact.png)
 
-![Prodesk Homepage](assets/footer.png)
+![Prodesk footer ](assets/footer.png)
 
 ## Project Structure
 - index.html
