@@ -26,7 +26,7 @@ A professional and responsive landing page developed for Prodesk IT's Digital Ma
 
 ![Prodesk About Section](assets/about.png)
 
-![Prodesk Services Section](assets/services.png)
+![service page](assets/service.png)
 
 ![Prodesk Contact Section](assets/contact.png)
 
