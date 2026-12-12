@@ -32,6 +32,9 @@ A professional and responsive landing page developed for Prodesk IT's Digital Ma
 
 ![Prodesk footer ](assets/footer.png)
 
+##DEMO VIDEO
+[Watch Prodesk Landing Page Demo](assets/VID-20261212-WA0009.mp4)
+
 ## Project Structure
 - index.html
 - style.css
