@@ -34,7 +34,9 @@ A professional and responsive landing page developed for Prodesk IT's Digital Ma
 
 ## Demo Video
 
-[▶ Watch Prodesk Landing Page Demo](VID-20261212-WA0009.mp4)
+## Demo Video
+
+[Watch Prodesk IT Landing Page Demo](https://youtu.be/GaJTlX2bBk8?si=kA4wtqwGFX7nEnEO)
 
 ## Project Structure
 - index.html
